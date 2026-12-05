@@ -1,0 +1,37 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Backup folders
+[Bb]ackups/
+
+# Incoming datasets
+[Uu]pdates/
+
+# Testing files
+update_test/
+*.tmp
+
+# Original large dataset
+ipl.csv
+
+# Sensitive configuration
+.env
+.streamlit/secrets.toml
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor configuration
+.vscode/
