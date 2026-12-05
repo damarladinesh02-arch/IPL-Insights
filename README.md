@@ -504,3 +504,6 @@ The project uses historical IPL ball-by-ball data obtained from Kaggle. Dataset 
 **IPL Insights — Machine Learning & Cricket Analytics**
 
 Built with Python, Machine Learning and a passion for cricket.
+## Live Application
+
+[Launch IPL Insights](https://ipl-insights-cezpabcmkpxfwrswrbvefi.streamlit.app/)
